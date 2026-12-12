@@ -450,6 +450,24 @@
       "watermark": "no",
       "notes": "Adds a searchable OCR text layer to scanned PDFs while preserving the original page images where possible.",
       "last_verified": "2026-08-19"
+    },
+    {
+      "name": "Piclabs",
+      "url": "https://piclabs.app/",
+      "documentation_url": "https://github.com/mkprimestudio/piclabs",
+      "types": ["web-app"],
+      "categories": ["archive", "audio", "data", "document", "image", "presentation", "video"],
+      "inputs": ["avif", "bmp", "csv", "docx", "gif", "html", "jpeg", "jpg", "json", "markdown", "mp4", "pdf", "png", "pptx", "svg", "tsv", "txt", "webm", "webp", "xml", "yaml", "zip"],
+      "outputs": ["csv", "docx", "gif", "html", "jpeg", "jpg", "json", "markdown", "mp4", "pdf", "png", "pptx", "tsv", "txt", "webm", "webp", "zip"],
+      "platforms": ["browser"],
+      "free": "yes",
+      "account_required": "no",
+      "local_processing": "yes",
+      "open_source": "yes",
+      "batch": "yes",
+      "watermark": "no",
+      "notes": "574 browser tools for PDF, image, audio, video and data work. Files are converted on the device; only the text an OCR tool reads is sent, optionally, for correction.",
+      "last_verified": "2026-12-12"
     }
   ]
 }
