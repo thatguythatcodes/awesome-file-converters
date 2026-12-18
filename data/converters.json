@@ -450,6 +450,24 @@
       "watermark": "no",
       "notes": "Adds a searchable OCR text layer to scanned PDFs while preserving the original page images where possible.",
       "last_verified": "2026-08-19"
+    },
+    {
+      "name": "SnapShrink Tools",
+      "url": "https://snapshrink-tools.pages.dev/",
+      "documentation_url": "https://github.com/snapshrink-tools/snapshrink-tools#what-you-can-do",
+      "types": ["web-app"],
+      "categories": ["image"],
+      "inputs": ["avif", "bmp", "gif", "jpeg", "jpg", "png", "svg", "webp"],
+      "outputs": ["ico", "jpeg", "jpg", "png", "webp"],
+      "platforms": ["browser"],
+      "free": "yes",
+      "account_required": "no",
+      "local_processing": "yes",
+      "open_source": "no",
+      "batch": "yes",
+      "watermark": "no",
+      "notes": "Free, ad-supported browser-only image toolkit: converts AVIF, BMP, GIF, JPEG, PNG, SVG and WebP images on-device, with batches of up to 60 files and a ZIP download; no account or upload.",
+      "last_verified": "2026-12-18"
     }
   ]
 }
