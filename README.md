@@ -68,6 +68,7 @@ The canonical, machine-readable index lives in [`data/converters.json`](data/con
 | [OCRmyPDF](https://ocrmypdf.readthedocs.io/) | CLI / library | Searchable scanned PDFs | Yes | Yes | Yes | No |
 
 This table is intentionally concise. See the dataset for formats, platforms, account requirements, pricing notes, and verification dates.
+| [PitchShiftLab](https://pitchshiftlab.com/) | Web app | Pitch, key, 432 Hz & BPM shifting with local WAV/MP3 export | Yes | Yes | No | No |
 
 ## What makes this list different
 
