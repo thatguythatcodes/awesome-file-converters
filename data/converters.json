@@ -5,11 +5,30 @@
       "name": "Squoosh",
       "url": "https://squoosh.app/",
       "documentation_url": "https://github.com/GoogleChromeLabs/squoosh",
-      "types": ["web-app"],
-      "categories": ["image"],
-      "inputs": ["avif", "gif", "jpeg", "jpg", "png", "webp"],
-      "outputs": ["avif", "jpeg", "jpg", "png", "webp"],
-      "platforms": ["browser"],
+      "types": [
+        "web-app"
+      ],
+      "categories": [
+        "image"
+      ],
+      "inputs": [
+        "avif",
+        "gif",
+        "jpeg",
+        "jpg",
+        "png",
+        "webp"
+      ],
+      "outputs": [
+        "avif",
+        "jpeg",
+        "jpg",
+        "png",
+        "webp"
+      ],
+      "platforms": [
+        "browser"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -23,11 +42,75 @@
       "name": "Crest Convert",
       "url": "https://crestconvert.com/",
       "documentation_url": "https://crestconvert.com/#all-conversions",
-      "types": ["web-app"],
-      "categories": ["data", "document", "ebook", "image", "presentation"],
-      "inputs": ["ai", "avif", "bmp", "csv", "doc", "docx", "eps", "epub", "gif", "heic", "html", "ico", "jpg", "odp", "ods", "odt", "pdf", "png", "ppt", "pptx", "ps", "psd", "rtf", "svg", "tiff", "txt", "webp", "xls", "xlsx"],
-      "outputs": ["bmp", "csv", "doc", "docx", "epub", "gif", "heic", "html", "ico", "jpg", "odp", "ods", "odt", "pdf", "png", "ppt", "pptx", "rtf", "tiff", "txt", "webp", "xls", "xlsx"],
-      "platforms": ["browser"],
+      "types": [
+        "web-app"
+      ],
+      "categories": [
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "presentation"
+      ],
+      "inputs": [
+        "ai",
+        "avif",
+        "bmp",
+        "csv",
+        "doc",
+        "docx",
+        "eps",
+        "epub",
+        "gif",
+        "heic",
+        "html",
+        "ico",
+        "jpg",
+        "odp",
+        "ods",
+        "odt",
+        "pdf",
+        "png",
+        "ppt",
+        "pptx",
+        "ps",
+        "psd",
+        "rtf",
+        "svg",
+        "tiff",
+        "txt",
+        "webp",
+        "xls",
+        "xlsx"
+      ],
+      "outputs": [
+        "bmp",
+        "csv",
+        "doc",
+        "docx",
+        "epub",
+        "gif",
+        "heic",
+        "html",
+        "ico",
+        "jpg",
+        "odp",
+        "ods",
+        "odt",
+        "pdf",
+        "png",
+        "ppt",
+        "pptx",
+        "rtf",
+        "tiff",
+        "txt",
+        "webp",
+        "xls",
+        "xlsx"
+      ],
+      "platforms": [
+        "browser"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -41,11 +124,44 @@
       "name": "ImageMagick",
       "url": "https://imagemagick.org/",
       "documentation_url": "https://imagemagick.org/script/formats.php",
-      "types": ["cli", "library"],
-      "categories": ["image"],
-      "inputs": ["avif", "bmp", "gif", "heic", "jpeg", "jpg", "pdf", "png", "svg", "tiff", "webp"],
-      "outputs": ["avif", "bmp", "gif", "heic", "jpeg", "jpg", "pdf", "png", "svg", "tiff", "webp"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "image"
+      ],
+      "inputs": [
+        "avif",
+        "bmp",
+        "gif",
+        "heic",
+        "jpeg",
+        "jpg",
+        "pdf",
+        "png",
+        "svg",
+        "tiff",
+        "webp"
+      ],
+      "outputs": [
+        "avif",
+        "bmp",
+        "gif",
+        "heic",
+        "jpeg",
+        "jpg",
+        "pdf",
+        "png",
+        "svg",
+        "tiff",
+        "webp"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -59,11 +175,48 @@
       "name": "FFmpeg",
       "url": "https://ffmpeg.org/",
       "documentation_url": "https://ffmpeg.org/documentation.html",
-      "types": ["cli", "library"],
-      "categories": ["audio", "image", "video"],
-      "inputs": ["aac", "avi", "flac", "gif", "mkv", "mov", "mp3", "mp4", "ogg", "opus", "wav", "webm"],
-      "outputs": ["aac", "avi", "flac", "gif", "mkv", "mov", "mp3", "mp4", "ogg", "opus", "wav", "webm"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "audio",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "aac",
+        "avi",
+        "flac",
+        "gif",
+        "mkv",
+        "mov",
+        "mp3",
+        "mp4",
+        "ogg",
+        "opus",
+        "wav",
+        "webm"
+      ],
+      "outputs": [
+        "aac",
+        "avi",
+        "flac",
+        "gif",
+        "mkv",
+        "mov",
+        "mp3",
+        "mp4",
+        "ogg",
+        "opus",
+        "wav",
+        "webm"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -77,11 +230,40 @@
       "name": "Pandoc",
       "url": "https://pandoc.org/",
       "documentation_url": "https://pandoc.org/MANUAL.html",
-      "types": ["cli", "library"],
-      "categories": ["document", "ebook"],
-      "inputs": ["docx", "epub", "html", "json", "latex", "markdown", "odt", "rst"],
-      "outputs": ["docx", "epub", "html", "json", "latex", "markdown", "odt", "pdf", "rst"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "document",
+        "ebook"
+      ],
+      "inputs": [
+        "docx",
+        "epub",
+        "html",
+        "json",
+        "latex",
+        "markdown",
+        "odt",
+        "rst"
+      ],
+      "outputs": [
+        "docx",
+        "epub",
+        "html",
+        "json",
+        "latex",
+        "markdown",
+        "odt",
+        "pdf",
+        "rst"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -95,11 +277,36 @@
       "name": "Calibre",
       "url": "https://calibre-ebook.com/",
       "documentation_url": "https://manual.calibre-ebook.com/conversion.html",
-      "types": ["cli", "desktop"],
-      "categories": ["ebook"],
-      "inputs": ["azw3", "docx", "epub", "html", "mobi", "pdf", "txt"],
-      "outputs": ["azw3", "docx", "epub", "html", "mobi", "pdf", "txt"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "desktop"
+      ],
+      "categories": [
+        "ebook"
+      ],
+      "inputs": [
+        "azw3",
+        "docx",
+        "epub",
+        "html",
+        "mobi",
+        "pdf",
+        "txt"
+      ],
+      "outputs": [
+        "azw3",
+        "docx",
+        "epub",
+        "html",
+        "mobi",
+        "pdf",
+        "txt"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -113,11 +320,45 @@
       "name": "LibreOffice",
       "url": "https://www.libreoffice.org/",
       "documentation_url": "https://help.libreoffice.org/latest/en-US/text/shared/guide/convertfilters.html",
-      "types": ["cli", "desktop"],
-      "categories": ["data", "document", "presentation"],
-      "inputs": ["csv", "doc", "docx", "odp", "ods", "odt", "ppt", "pptx", "rtf", "xls", "xlsx"],
-      "outputs": ["csv", "docx", "html", "odp", "ods", "odt", "pdf", "pptx", "txt", "xlsx"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "desktop"
+      ],
+      "categories": [
+        "data",
+        "document",
+        "presentation"
+      ],
+      "inputs": [
+        "csv",
+        "doc",
+        "docx",
+        "odp",
+        "ods",
+        "odt",
+        "ppt",
+        "pptx",
+        "rtf",
+        "xls",
+        "xlsx"
+      ],
+      "outputs": [
+        "csv",
+        "docx",
+        "html",
+        "odp",
+        "ods",
+        "odt",
+        "pdf",
+        "pptx",
+        "txt",
+        "xlsx"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -131,11 +372,30 @@
       "name": "CloudConvert",
       "url": "https://cloudconvert.com/",
       "documentation_url": "https://cloudconvert.com/formats",
-      "types": ["api", "web-app"],
-      "categories": ["archive", "audio", "data", "document", "ebook", "image", "presentation", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["api", "browser"],
+      "types": [
+        "api",
+        "web-app"
+      ],
+      "categories": [
+        "archive",
+        "audio",
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "presentation",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "api",
+        "browser"
+      ],
       "free": "limited",
       "account_required": "optional",
       "local_processing": "no",
@@ -149,11 +409,28 @@
       "name": "Convertio",
       "url": "https://convertio.co/",
       "documentation_url": "https://convertio.co/formats/",
-      "types": ["web-app"],
-      "categories": ["archive", "audio", "data", "document", "ebook", "image", "presentation", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["browser"],
+      "types": [
+        "web-app"
+      ],
+      "categories": [
+        "archive",
+        "audio",
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "presentation",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "browser"
+      ],
       "free": "limited",
       "account_required": "optional",
       "local_processing": "no",
@@ -167,11 +444,38 @@
       "name": "VLC media player",
       "url": "https://www.videolan.org/vlc/",
       "documentation_url": "https://docs.videolan.me/vlc-user/desktop/3.0/en/advanced/transcode/index.html",
-      "types": ["cli", "desktop"],
-      "categories": ["audio", "video"],
-      "inputs": ["avi", "flac", "mkv", "mov", "mp3", "mp4", "ogg", "wav", "webm"],
-      "outputs": ["flac", "mp3", "mp4", "ogg", "wav", "webm"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "desktop"
+      ],
+      "categories": [
+        "audio",
+        "video"
+      ],
+      "inputs": [
+        "avi",
+        "flac",
+        "mkv",
+        "mov",
+        "mp3",
+        "mp4",
+        "ogg",
+        "wav",
+        "webm"
+      ],
+      "outputs": [
+        "flac",
+        "mp3",
+        "mp4",
+        "ogg",
+        "wav",
+        "webm"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -185,11 +489,33 @@
       "name": "Inkscape",
       "url": "https://inkscape.org/",
       "documentation_url": "https://inkscape-manuals.readthedocs.io/en/latest/import-other-formats.html",
-      "types": ["cli", "desktop"],
-      "categories": ["image"],
-      "inputs": ["ai", "dxf", "eps", "pdf", "png", "svg"],
-      "outputs": ["eps", "pdf", "png", "ps", "svg"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "desktop"
+      ],
+      "categories": [
+        "image"
+      ],
+      "inputs": [
+        "ai",
+        "dxf",
+        "eps",
+        "pdf",
+        "png",
+        "svg"
+      ],
+      "outputs": [
+        "eps",
+        "pdf",
+        "png",
+        "ps",
+        "svg"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -203,11 +529,26 @@
       "name": "VERT",
       "url": "https://vert.sh/",
       "documentation_url": "https://github.com/VERT-sh/VERT",
-      "types": ["self-hosted", "web-app"],
-      "categories": ["audio", "document", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["browser", "docker"],
+      "types": [
+        "self-hosted",
+        "web-app"
+      ],
+      "categories": [
+        "audio",
+        "document",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "browser",
+        "docker"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "mixed",
@@ -221,11 +562,27 @@
       "name": "ConvertX",
       "url": "https://github.com/C4illin/ConvertX",
       "documentation_url": "https://github.com/C4illin/ConvertX#converters-supported",
-      "types": ["self-hosted", "web-app"],
-      "categories": ["audio", "data", "document", "ebook", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["docker"],
+      "types": [
+        "self-hosted",
+        "web-app"
+      ],
+      "categories": [
+        "audio",
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "docker"
+      ],
       "free": "yes",
       "account_required": "yes",
       "local_processing": "yes",
@@ -239,11 +596,36 @@
       "name": "Stirling PDF",
       "url": "https://www.stirlingpdf.com/",
       "documentation_url": "https://docs.stirlingpdf.com/",
-      "types": ["api", "desktop", "self-hosted", "web-app"],
-      "categories": ["document", "image"],
-      "inputs": ["docx", "html", "jpg", "pdf", "png"],
-      "outputs": ["docx", "html", "jpg", "pdf", "png", "txt"],
-      "platforms": ["browser", "desktop", "docker"],
+      "types": [
+        "api",
+        "desktop",
+        "self-hosted",
+        "web-app"
+      ],
+      "categories": [
+        "document",
+        "image"
+      ],
+      "inputs": [
+        "docx",
+        "html",
+        "jpg",
+        "pdf",
+        "png"
+      ],
+      "outputs": [
+        "docx",
+        "html",
+        "jpg",
+        "pdf",
+        "png",
+        "txt"
+      ],
+      "platforms": [
+        "browser",
+        "desktop",
+        "docker"
+      ],
       "free": "yes",
       "account_required": "optional",
       "local_processing": "yes",
@@ -257,11 +639,26 @@
       "name": "HandBrake",
       "url": "https://handbrake.fr/",
       "documentation_url": "https://handbrake.fr/docs/",
-      "types": ["cli", "desktop"],
-      "categories": ["video"],
-      "inputs": ["many"],
-      "outputs": ["mkv", "mp4", "webm"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "desktop"
+      ],
+      "categories": [
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "mkv",
+        "mp4",
+        "webm"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -275,11 +672,29 @@
       "name": "Transmute",
       "url": "https://transmute.sh/",
       "documentation_url": "https://transmute.sh/conversions",
-      "types": ["api", "self-hosted", "web-app"],
-      "categories": ["audio", "data", "document", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["api", "browser", "docker"],
+      "types": [
+        "api",
+        "self-hosted",
+        "web-app"
+      ],
+      "categories": [
+        "audio",
+        "data",
+        "document",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "api",
+        "browser",
+        "docker"
+      ],
       "free": "yes",
       "account_required": "yes",
       "local_processing": "yes",
@@ -293,11 +708,24 @@
       "name": "File Converter",
       "url": "https://file-converter.io/",
       "documentation_url": "https://github.com/Tichau/FileConverter/wiki",
-      "types": ["desktop"],
-      "categories": ["audio", "document", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["windows"],
+      "types": [
+        "desktop"
+      ],
+      "categories": [
+        "audio",
+        "document",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -311,11 +739,46 @@
       "name": "XnConvert",
       "url": "https://www.xnview.com/en/xnconvert/",
       "documentation_url": "https://www.xnview.com/en/xnconvert/#formats",
-      "types": ["desktop"],
-      "categories": ["image"],
-      "inputs": ["avif", "cr2", "gif", "heic", "heif", "jpeg", "jxl", "openexr", "pdf", "png", "psd", "raw", "tiff", "webp"],
-      "outputs": ["avif", "gif", "heic", "heif", "jpeg", "jxl", "openexr", "pdf", "png", "tiff", "webp"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "desktop"
+      ],
+      "categories": [
+        "image"
+      ],
+      "inputs": [
+        "avif",
+        "cr2",
+        "gif",
+        "heic",
+        "heif",
+        "jpeg",
+        "jxl",
+        "openexr",
+        "pdf",
+        "png",
+        "psd",
+        "raw",
+        "tiff",
+        "webp"
+      ],
+      "outputs": [
+        "avif",
+        "gif",
+        "heic",
+        "heif",
+        "jpeg",
+        "jxl",
+        "openexr",
+        "pdf",
+        "png",
+        "tiff",
+        "webp"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "limited",
       "account_required": "no",
       "local_processing": "yes",
@@ -329,11 +792,36 @@
       "name": "SoX",
       "url": "https://sourceforge.net/projects/sox/",
       "documentation_url": "https://sourceforge.net/p/sox/code/ci/master/tree/soxformat.7",
-      "types": ["cli", "library"],
-      "categories": ["audio"],
-      "inputs": ["aiff", "au", "flac", "mp3", "ogg", "raw", "wav"],
-      "outputs": ["aiff", "au", "flac", "mp3", "ogg", "raw", "wav"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "audio"
+      ],
+      "inputs": [
+        "aiff",
+        "au",
+        "flac",
+        "mp3",
+        "ogg",
+        "raw",
+        "wav"
+      ],
+      "outputs": [
+        "aiff",
+        "au",
+        "flac",
+        "mp3",
+        "ogg",
+        "raw",
+        "wav"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -347,11 +835,32 @@
       "name": "Ghostscript",
       "url": "https://www.ghostscript.com/",
       "documentation_url": "https://ghostscript.readthedocs.io/en/latest/Use.html",
-      "types": ["cli", "library"],
-      "categories": ["document", "image"],
-      "inputs": ["eps", "pdf", "ps"],
-      "outputs": ["eps", "jpeg", "pdf", "png", "ps", "tiff"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "document",
+        "image"
+      ],
+      "inputs": [
+        "eps",
+        "pdf",
+        "ps"
+      ],
+      "outputs": [
+        "eps",
+        "jpeg",
+        "pdf",
+        "png",
+        "ps",
+        "tiff"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -365,11 +874,65 @@
       "name": "BentoPDF",
       "url": "https://bentopdf.com/",
       "documentation_url": "https://github.com/alam00000/bentopdf#-features--tools-supported",
-      "types": ["self-hosted", "web-app"],
-      "categories": ["data", "document", "ebook", "image", "presentation"],
-      "inputs": ["csv", "doc", "docx", "epub", "gif", "heic", "html", "jpeg", "jpg", "json", "mobi", "odp", "ods", "odt", "pdf", "png", "ppt", "pptx", "psd", "rtf", "svg", "tiff", "txt", "webp", "xls", "xlsx", "xml"],
-      "outputs": ["csv", "docx", "html", "jpeg", "jpg", "json", "pdf", "png", "svg", "tiff", "txt", "webp", "xlsx"],
-      "platforms": ["browser", "docker"],
+      "types": [
+        "self-hosted",
+        "web-app"
+      ],
+      "categories": [
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "presentation"
+      ],
+      "inputs": [
+        "csv",
+        "doc",
+        "docx",
+        "epub",
+        "gif",
+        "heic",
+        "html",
+        "jpeg",
+        "jpg",
+        "json",
+        "mobi",
+        "odp",
+        "ods",
+        "odt",
+        "pdf",
+        "png",
+        "ppt",
+        "pptx",
+        "psd",
+        "rtf",
+        "svg",
+        "tiff",
+        "txt",
+        "webp",
+        "xls",
+        "xlsx",
+        "xml"
+      ],
+      "outputs": [
+        "csv",
+        "docx",
+        "html",
+        "jpeg",
+        "jpg",
+        "json",
+        "pdf",
+        "png",
+        "svg",
+        "tiff",
+        "txt",
+        "webp",
+        "xlsx"
+      ],
+      "platforms": [
+        "browser",
+        "docker"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -383,11 +946,28 @@
       "name": "FreeConvert",
       "url": "https://www.freeconvert.com/",
       "documentation_url": "https://www.freeconvert.com/",
-      "types": ["api", "web-app"],
-      "categories": ["archive", "audio", "document", "ebook", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["api", "browser"],
+      "types": [
+        "api",
+        "web-app"
+      ],
+      "categories": [
+        "archive",
+        "audio",
+        "document",
+        "ebook",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "api",
+        "browser"
+      ],
       "free": "limited",
       "account_required": "optional",
       "local_processing": "no",
@@ -401,11 +981,27 @@
       "name": "Zamzar",
       "url": "https://www.zamzar.com/",
       "documentation_url": "https://www.zamzar.com/converters/",
-      "types": ["api", "web-app"],
-      "categories": ["audio", "document", "ebook", "image", "video"],
-      "inputs": ["many"],
-      "outputs": ["many"],
-      "platforms": ["api", "browser"],
+      "types": [
+        "api",
+        "web-app"
+      ],
+      "categories": [
+        "audio",
+        "document",
+        "ebook",
+        "image",
+        "video"
+      ],
+      "inputs": [
+        "many"
+      ],
+      "outputs": [
+        "many"
+      ],
+      "platforms": [
+        "api",
+        "browser"
+      ],
       "free": "limited",
       "account_required": "optional",
       "local_processing": "no",
@@ -419,11 +1015,42 @@
       "name": "MarkItDown",
       "url": "https://github.com/microsoft/markitdown",
       "documentation_url": "https://github.com/microsoft/markitdown#markitdown",
-      "types": ["cli", "library"],
-      "categories": ["archive", "audio", "data", "document", "ebook", "image", "presentation"],
-      "inputs": ["csv", "docx", "epub", "html", "image", "json", "mp3", "pdf", "pptx", "wav", "xlsx", "xml", "zip"],
-      "outputs": ["markdown"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "archive",
+        "audio",
+        "data",
+        "document",
+        "ebook",
+        "image",
+        "presentation"
+      ],
+      "inputs": [
+        "csv",
+        "docx",
+        "epub",
+        "html",
+        "image",
+        "json",
+        "mp3",
+        "pdf",
+        "pptx",
+        "wav",
+        "xlsx",
+        "xml",
+        "zip"
+      ],
+      "outputs": [
+        "markdown"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -437,11 +1064,24 @@
       "name": "OCRmyPDF",
       "url": "https://ocrmypdf.readthedocs.io/",
       "documentation_url": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html",
-      "types": ["cli", "library"],
-      "categories": ["document"],
-      "inputs": ["pdf"],
-      "outputs": ["pdf"],
-      "platforms": ["linux", "macos", "windows"],
+      "types": [
+        "cli",
+        "library"
+      ],
+      "categories": [
+        "document"
+      ],
+      "inputs": [
+        "pdf"
+      ],
+      "outputs": [
+        "pdf"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
       "free": "yes",
       "account_required": "no",
       "local_processing": "yes",
@@ -450,6 +1090,34 @@
       "watermark": "no",
       "notes": "Adds a searchable OCR text layer to scanned PDFs while preserving the original page images where possible.",
       "last_verified": "2026-08-19"
+    },
+    {
+      "name": "MD Convert (PDF to Markdown)",
+      "url": "https://mdconvert.net/pdf-to-markdown",
+      "documentation_url": "https://mdconvert.net/pdf-to-markdown",
+      "types": [
+        "web-app"
+      ],
+      "categories": [
+        "document"
+      ],
+      "inputs": [
+        "pdf"
+      ],
+      "outputs": [
+        "md"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "free": "yes",
+      "account_required": "no",
+      "local_processing": "yes",
+      "open_source": "unknown",
+      "batch": "no",
+      "watermark": "no",
+      "notes": "Extracts selectable PDF text into a Markdown draft with page headings. One file at a time; no OCR for scans. Tables and multi-column text may require cleanup.",
+      "last_verified": "2026-12-21"
     }
   ]
 }
