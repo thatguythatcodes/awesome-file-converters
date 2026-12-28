@@ -450,6 +450,24 @@
       "watermark": "no",
       "notes": "Adds a searchable OCR text layer to scanned PDFs while preserving the original page images where possible.",
       "last_verified": "2026-08-19"
+    },
+    {
+      "name": "Devopics",
+      "url": "https://devopics.com/",
+      "documentation_url": "https://devopics.com/categories/excel-and-csv/",
+      "types": ["web-app"],
+      "categories": ["data", "document", "image"],
+      "inputs": ["csv", "jpeg", "jpg", "json", "pdf", "png", "svg", "tsv", "webp", "xlsx", "xml", "yaml"],
+      "outputs": ["csv", "jpeg", "jpg", "json", "pdf", "png", "tsv", "webp", "xlsx", "xml", "yaml"],
+      "platforms": ["browser"],
+      "free": "yes",
+      "account_required": "no",
+      "local_processing": "yes",
+      "open_source": "no",
+      "batch": "yes",
+      "watermark": "no",
+      "notes": "Free browser-based converter and utility suite (225 live tools across PDF, images, CSV/XLSX, JSON/YAML/XML). Supported tools process locally in the browser with no account or watermarks; proprietary (closed-source) with consent-gated analytics.",
+      "last_verified": "2026-12-28"
     }
   ]
 }
