@@ -450,6 +450,35 @@
       "watermark": "no",
       "notes": "Adds a searchable OCR text layer to scanned PDFs while preserving the original page images where possible.",
       "last_verified": "2026-08-19"
+    },
+    {
+      "name": "Toolardo PDF to Excel",
+      "url": "https://toolardo.com/excel/pdf-to-excel",
+      "documentation_url": "https://toolardo.com/excel/pdf-to-excel",
+      "types": [
+        "web-app"
+      ],
+      "categories": [
+        "data",
+        "document"
+      ],
+      "inputs": [
+        "pdf"
+      ],
+      "outputs": [
+        "xlsx"
+      ],
+      "platforms": [
+        "browser"
+      ],
+      "free": "yes",
+      "account_required": "no",
+      "local_processing": "yes",
+      "open_source": "no",
+      "batch": "yes",
+      "watermark": "no",
+      "notes": "Converts digital PDF tables and scanned pages with on-device OCR; exports separate XLSX workbooks, optionally bundled in a ZIP. Complex tables may need manual cleanup. The web converter is distinct from the optional remote agent service.",
+      "last_verified": "2026-12-29"
     }
   ]
 }
